@@ -34,12 +34,9 @@
     open.style.display = "none";
     return;
   }
-  if (!android) {
-    msg.textContent = "Open this link on your Android phone to add the reminder.";
-    open.style.display = "none";
-    return;
-  }
-  /* Android intent link: opens the app if it is installed, otherwise goes to the Play Store listing. */
+  /* Android intent link: opens the app if it is installed, otherwise goes to the Play Store listing.
+     The button is always shown for a valid link (desktop-site mode and in-app browsers can hide "Android" from
+     the user agent); only the automatic redirect needs the Android user agent. */
   var intent = "intent://raghusakhamuri-ui.github.io/reminder-mitra-privacy/r.html#Intent"
     + ";scheme=https"
     + ";package=com.remindermitra"
@@ -47,7 +44,11 @@
     + ";S.browser_fallback_url=" + encodeURIComponent(STORE)
     + ";end";
   open.href = intent;
-  window.location.replace(intent);
+  if (android) {
+    window.location.replace(intent);
+  } else {
+    msg.textContent = "Tap \"Open in Reminder Mitra\" on your Android phone to add the reminder.";
+  }
 })();
 </script>
 </body>
