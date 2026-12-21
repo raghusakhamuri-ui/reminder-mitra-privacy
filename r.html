@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Reminder Mitra</title>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;padding:24px;background:#fff8f0;color:#222;text-align:center}
+  .box{max-width:420px;margin:48px auto}
+  a.btn{display:block;margin:12px 0;padding:14px;border-radius:12px;background:#ff7a00;color:#fff;font-weight:700;text-decoration:none}
+  a.btn.alt{background:#fff;color:#ff7a00;border:2px solid #ff7a00}
+  p{line-height:1.5}
+</style>
+</head>
+<body>
+<div class="box">
+  <h2>Reminder Mitra</h2>
+  <p id="msg">Opening the reminder in the app…</p>
+  <a id="open" class="btn" href="#">Open in Reminder Mitra</a>
+  <a id="store" class="btn alt" href="https://play.google.com/store/apps/details?id=com.remindermitra">Get Reminder Mitra</a>
+</div>
+<script>
+/* The reminder travels in the part of the address after "#". A browser never sends that part to any server,
+   so nothing is stored or sent anywhere: this page only passes it on to the app on this phone. */
+(function () {
+  var STORE = "https://play.google.com/store/apps/details?id=com.remindermitra";
+  var frag = (location.hash || "").replace(/^#/, "");
+  var android = /Android/i.test(navigator.userAgent);
+  var msg = document.getElementById("msg");
+  var open = document.getElementById("open");
+  if (!frag || frag.length > 4000 || !/^[A-Za-z0-9%._~=&+-]+$/.test(frag)) {
+    msg.textContent = "This reminder link is not valid.";
+    open.style.display = "none";
+    return;
+  }
+  if (!android) {
+    msg.textContent = "Open this link on your Android phone to add the reminder.";
+    open.style.display = "none";
+    return;
+  }
+  /* Android intent link: opens the app if it is installed, otherwise goes to the Play Store listing. */
+  var intent = "intent://raghusakhamuri-ui.github.io/reminder-mitra-privacy/r.html#Intent"
+    + ";scheme=https"
+    + ";package=com.remindermitra"
+    + ";S.payload=" + encodeURIComponent(frag)
+    + ";S.browser_fallback_url=" + encodeURIComponent(STORE)
+    + ";end";
+  open.href = intent;
+  window.location.replace(intent);
+})();
+</script>
+</body>
+</html>
