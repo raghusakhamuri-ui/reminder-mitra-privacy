@@ -54,9 +54,9 @@
 <p class="updated">Reminder Mitra</p>
 
 <div class="highlight">
-<strong>In short:</strong> Reminder Mitra does not collect, transmit, or store your personal data on any server of ours.
-All reminders, notes, and settings are kept locally on your device only. Speech recognition and ads are handled by
-Google services, and installs of the app are measured with the Meta (Facebook) SDK, as described below.
+<strong>In short:</strong> Your reminders, notes, medicines and settings stay on your device. Only if you use "Talk to
+Admin" are your chat messages sent to our chat database. Speech recognition and ads are handled by Google services,
+and installs of the app are measured with the Meta (Facebook) SDK, as described below.
 </div>
 
 <p>Reminder Mitra ("we", "our", "the app") is committed to protecting your privacy. This Privacy Policy explains
@@ -64,8 +64,8 @@ what information the app handles, how it is used, and the choices you have.</p>
 
 <h2>Information We Collect</h2>
 <p>Reminder Mitra stores the reminders you create — including titles, dates, times, and categories — entirely on
-your device using a local database. We do not upload your reminder content to any external server, and we have
-no backend server that receives this data.</p>
+your device using a local database. We do not upload your reminder content to any external server. The only content
+sent to us is what you write yourself in the optional "Talk to Admin" chat, described below.</p>
 
 <p>To function correctly, the app requests permissions for exact alarms, notifications, vibration, and
 (optionally) microphone access for voice-based reminder creation, and (optionally, Premium and Premium Plus)
@@ -77,15 +77,48 @@ and "Contacts (optional call button)" sections below.</p>
 
 <h2>Data Sharing</h2>
 <p>We do not sell, share, or transmit your personal reminder data to any third party. The third-party services involved are your phone's speech
-recognition service, Google AdMob (ads), Google Play (subscriptions) and the Meta (Facebook) SDK (install
-measurement), as described in the sections below.</p>
+recognition service, Google AdMob (ads), Google Play (subscriptions), the Meta (Facebook) SDK (install
+measurement) and Google Firebase (the "Talk to Admin" chat), as described in the sections below.</p>
 
 <h2>Install measurement (Meta SDK)</h2>
 <p>The app uses the Meta (Facebook) SDK only to measure how many people install and open the app from our
 advertisements. For that, your device's advertising ID and basic app events (install, app open) are sent to Meta.
 Your reminders, notes, voice, photos, contacts and medicines are never sent to Meta or to us; they stay on your
 phone. You can reset or delete the advertising ID in your phone's Google settings. The app uses the internet for:
-ads, subscriptions, the voice model download, and this measurement.</p>
+ads, subscriptions, the voice model download, the "Talk to Admin" chat and announcements, and this measurement.</p>
+
+<h2 id="chat">Talk to Admin (chat) and announcements</h2>
+<p>The app has a chat page where you can write to the people who made the app. Using it is optional.</p>
+<ul>
+<li><strong>What is stored when you send a message:</strong> the text of your messages and our replies, the time they
+were sent, a random anonymous ID created for your app on this device (no name, phone number, email or login is asked),
+your country (taken from the SIM or network country, otherwise the phone's language setting; your location is never
+used), and the app's voice language.</li>
+<li><strong>Where it is stored:</strong> in Google Firebase (Cloud Firestore and Firebase Authentication), operated by
+Google on our behalf. Data is sent over an encrypted connection. Google may process your IP address to provide the
+service.</li>
+<li><strong>Who can see it:</strong> you can see only your own chat. Only the app's administrator can read the chats and
+reply. We do not sell this data or use it for advertising. The chat page shows no ads.</li>
+<li><strong>Announcements:</strong> the app may download announcements (text and picture) from us, chosen by country, and
+may check about every 6 hours for a new reply or announcement, to show a badge or a notification. You can switch the
+"Messages from admin" notification off in your phone's settings.</li>
+<li><strong>Translate button:</strong> if you press it, the text of that announcement or reply is opened in Google
+Translate, under Google's privacy policy.</li>
+<li><strong>Blocking:</strong> we may block an anonymous ID that misuses the chat.</li>
+<li><strong>How long it is kept:</strong> until you ask us to delete it, or we delete it because it is no longer
+needed.</li>
+</ul>
+
+<h2 id="delete">How to delete your Reminder Mitra chat data</h2>
+<ol>
+<li>Send an email to <a href="mailto:raghu.sakhamuri@gmail.com">raghu.sakhamuri@gmail.com</a> with the subject "Delete my chat".</li>
+<li>Include the text of one or more messages you sent and their approximate date, so that we can find your chat. Please
+do not send other personal details.</li>
+<li>We delete the chat messages, the country and language saved with them, and the anonymous ID within 30 days. Nothing
+is kept after that.</li>
+</ol>
+<p>If you uninstall the app or clear its data, your phone forgets the anonymous ID and the old chat is no longer shown to
+you; to have it removed from our database, send the request above.</p>
 
 <h2>Voice and microphone</h2>
 <p>Reminder Mitra uses the microphone only for voice features you choose to use: Tap to Speak, the notification
@@ -117,10 +150,11 @@ ad interactions and app performance information to show and measure ads and prev
 your advertising ID in your device settings. Premium and Premium Plus remove ads. Premium and Premium Plus are paid
 subscriptions processed by Google Play; we do not receive or store your payment card details.</p>
 
-<h2>Local-Only Storage</h2>
-<p>All app data — reminders, notes, settings, and preferences — lives only in a local database on your device.
-Nothing is synced to the cloud or to any account. If you back up your device through your phone manufacturer's or
-Android's own backup mechanism, that backup is controlled by you and by that backup provider, not by us.</p>
+<h2>Where your data is stored</h2>
+<p>Reminders, notes, medicines, settings, and preferences live only on your device and are not synced to the cloud or to
+any account. The only exception is the "Talk to Admin" chat described above. If you back up your device through your phone
+manufacturer's or Android's own backup mechanism, that backup is controlled by you and by that backup provider, not by
+us.</p>
 
 <h2>Your Choices</h2>
 <p>You can delete any reminder at any time from within the app. Uninstalling the app removes all locally stored
@@ -137,7 +171,7 @@ after changes are published constitutes acceptance of the revised policy.</p>
 
 <h2>Contact Us</h2>
 <p>If you have questions about this Privacy Policy, please contact us through the support channel listed on the
-app's Google Play Store page.</p>
+app's Google Play Store page, by email at <a href="mailto:raghu.sakhamuri@gmail.com">raghu.sakhamuri@gmail.com</a>, or with "Talk to Admin" in the app.</p>
 
 <footer>
 This page is the published Privacy Policy for the Reminder Mitra Android app, provided for Google Play Store
